@@ -1,0 +1,13 @@
+# Backend
+backend/node_modules
+backend/.env
+backend/dist
+
+# Frontend
+frontend/node_modules
+frontend/.env
+frontend/build
+frontend/.DS_Store
+
+# Docker
+**/docker-data
